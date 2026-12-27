@@ -1,30 +1,30 @@
-# Hi, I'm Baran 👋
+hi, i'm baran
 
-Computer science & engineering student at **[École Polytechnique](https://www.polytechnique.edu/en)**
-(Bachelor of Science, 2025 – 2028), based in Paris / Palaiseau. I enjoy building small, focused,
-native tools, with an eye on security and clean design.
+math & physics undergrad at [école polytechnique](https://www.polytechnique.edu/en), paris.
+i like problems where math, physics and code meet, and i build small mac apps on the side.
 
-## 🚀 Featured projects
+### research
 
-**[Authenticator](https://github.com/baranfuad/Authenticator)**: a native macOS menu-bar 2FA (TOTP)
-code generator.
-- Imports QR codes, `otpauth://` links and Google Authenticator exports
-- Secrets stay in the macOS Keychain, with Touch ID lock and zero third-party dependencies
-- Swift 6 · SwiftUI · AppKit · CI with GitHub Actions
-- [Download the latest release](https://github.com/baranfuad/Authenticator/releases/latest)
+- [when does pappus still work?](https://github.com/baranfuad/pappus): a 16-page paper
+  ([pdf](https://github.com/baranfuad/pappus/blob/main/pappus_paper.pdf)) on when pappus's
+  centroid theorem still holds for solids sliced along curved paths. proofs, python simulations
+  and a computer-assisted proof for the torus. made with ai tools, every result checked by
+  separate code.
+- three-body simulation (in progress): the general three-body problem in python, from periodic
+  orbits to chaos, turned into music using kepler's angular speed → pitch idea.
 
-**[TransLens](https://github.com/baranfuad/TransLens)**: a native macOS menu-bar translation and
-OCR tool.
-- `⌃⌘T` translates selected text in any app, `⌃⌘O` reads and translates a screen region
-- On-device translation (Apple Translation) and OCR (Vision): no account, no API key, works offline
-- Swift 6 · SwiftUI · AppKit · SwiftData · CI with GitHub Actions
-- [Download the latest release](https://github.com/baranfuad/TransLens/releases/latest)
+### apps
 
-## 🛠️ Tech I work with
+- [authenticator](https://github.com/baranfuad/Authenticator): menu-bar 2fa codes for macos.
+  imports google authenticator exports and keeps secrets in the keychain.
+  [download](https://github.com/baranfuad/Authenticator/releases/latest)
+- [translens](https://github.com/baranfuad/TransLens): menu-bar translation and ocr for macos,
+  fully on-device. [download](https://github.com/baranfuad/TransLens/releases/latest)
 
-Swift · SwiftUI · Python · Git · macOS
+### stack
 
-## 📫 Contact
+python (numpy, scipy, matplotlib), swift, java, latex, git
 
-- [LinkedIn](https://www.linkedin.com/in/baran-akter-8701561a6)
-- [baranfuad@gmail.com](mailto:baranfuad@gmail.com)
+### contact
+
+baran.akter@polytechnique.edu · baranfuad@gmail.com · [x](https://x.com/akter_baran)
